@@ -93,9 +93,7 @@ Detailed findings and comparison tables are provided in the research report and 
 - SIFT: https://sift.bii.a-star.edu.sg/
 - gnomAD: https://gnomad.broadinstitute.org/
 - UniProt: https://www.uniprot.org/
-
-Additional scientific references are provided in [References.md](References.md).
-
+  
 ## Project Type
 
 Independent Bioinformatics Side Project
