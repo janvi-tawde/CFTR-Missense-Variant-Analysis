@@ -80,9 +80,9 @@ Detailed findings and comparison tables are provided in the research report and 
 
 ## Project Files
 
-- [Final Research Report (PDF)](report/CFTR_Missense_Variants_In_Silico_Analysis_Final.pdf) – Complete research report presenting the background, methodology, results, discussion, and conclusions.
+- [Final Research Report (PDF)](report/CFTR_Missense_Variants_In_Silico_Analysis.pdf) – Complete research report presenting the background, methodology, results, discussion, and conclusions.
 
-- [Editable Research Report (DOCX)](report/CFTR_Missense_Variants_In_Silico_Analysis_Final.docx) – Editable version of the final research report.
+- [Editable Research Report (DOCX)](report/CFTR_Missense_Variants_In_Silico_Analysis.docx) – Editable version of the final research report.
 
 - [CFTR Variant Analysis Dataset (XLSX)](data/CFTR_Variant_Analysis.xlsx) – Spreadsheet containing the five selected variants and their computational analysis data.
 
