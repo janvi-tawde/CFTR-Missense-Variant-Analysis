@@ -77,8 +77,8 @@ CFTR-Missense-Variant-Analysis/
 
 ## Project Files
 
-- [Final Research Report (PDF)](report/CFTR_Missense_Variants_In_Silico_Analysis_Final.pdf)
-- [Editable Research Report (DOCX)](report/CFTR_Missense_Variants_In_Silico_Analysis_Final.docx)
+- [Final Research Report (PDF)](report/CFTR_Missense_Variants_In_Silico_Analysis.pdf)
+- [Editable Research Report (DOCX)](report/CFTR_Missense_Variants_In_Silico_Analysis.docx)
 - [CFTR Variant Analysis Dataset (Excel)](data/CFTR_Variant_Analysis.xlsx)
 
 ## Limitations
