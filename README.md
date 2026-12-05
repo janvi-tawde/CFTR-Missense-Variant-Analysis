@@ -1,118 +1,107 @@
-# Integrative Computational Analysis of Selected CFTR Missense Variants
+# An Integrative In Silico Analysis of Selected CFTR Missense Variants of Uncertain Significance
 
 ## Project Overview
 
-This independent bioinformatics project investigates five selected missense variants of the **CFTR (Cystic Fibrosis Transmembrane Conductance Regulator)** gene in the context of cystic fibrosis.
+This project presents an independent bioinformatics investigation of selected missense variants in the **CFTR (Cystic Fibrosis Transmembrane Conductance Regulator)** gene associated with cystic fibrosis.
 
-The study integrates publicly available genetic and protein databases with computational prediction tools to explore the potential functional effects of selected CFTR variants classified as Variants of Uncertain Significance (VUS) in ClinVar.
+The study focuses on five selected variants classified as Variants of Uncertain Significance (VUS) in ClinVar. Multiple computational databases and prediction tools were used to investigate their potential functional and structural effects.
 
-The analysis combines variant annotation, protein function prediction, population frequency investigation, and protein-level interpretation to compare the available computational evidence.
+The analysis integrates information from ClinVar, PolyPhen-2, SIFT, gnomAD and UniProt to understand variant classification, predicted protein effects and population allele frequencies.
 
 ## Objectives
 
-- Identify five selected CFTR missense variants using ClinVar.
-- Investigate predicted protein effects using PolyPhen-2 and SIFT.
+- Identify selected CFTR missense variants classified as VUS in ClinVar.
+- Investigate their potential impact on protein function using PolyPhen-2 and SIFT.
 - Examine population allele frequency information using gnomAD.
-- Explore protein features and functional annotations using UniProt.
-- Integrate and compare computational evidence across the selected variants.
+- Explore the functional regions and biological significance of CFTR using UniProt.
+- Integrate computational predictions to compare the selected variants.
+- Understand the limitations of in silico variant interpretation.
 
-## Variants Analysed
+## Gene and Disease Background
 
-Five selected CFTR missense variants were included in this study.
+**Gene:** CFTR  
+**Full Name:** Cystic Fibrosis Transmembrane Conductance Regulator  
+**Associated Disease:** Cystic Fibrosis  
+**Gene Type:** Protein-coding gene
 
-| Variant | Coding DNA change | Protein change |
-|---|---|---|
-| S4L | c.11C>T | p.Ser4Leu |
-| S10T | c.29G>C | p.Ser10Thr |
-| R31L | c.92G>T | p.Arg31Leu |
-| Q39H | c.117A>C | p.Gln39His |
-| D58V | c.173A>T | p.Asp58Val |
+The CFTR gene encodes a membrane protein that functions as a chloride and bicarbonate ion channel. Variations in this gene can affect protein production, processing, regulation or channel function and may contribute to cystic fibrosis.
 
-## Tools and Databases
+## Variants Selected
 
-| Tool / Database | Application |
+Five selected CFTR missense variants classified as Variants of Uncertain Significance (VUS) were investigated.
+
+The variants were collected from ClinVar and evaluated using multiple computational resources.
+
+## Databases and Tools Used
+
+| Database / Tool | Purpose |
 |---|---|
-| ClinVar | Variant identification and clinical significance annotation |
-| PolyPhen-2 | Prediction of potential effects of amino acid substitutions on protein function |
-| SIFT | Prediction of whether amino acid substitutions may affect protein function |
-| gnomAD | Investigation of population allele frequency information |
-| UniProt | Protein sequence, functional features, and annotation |
+| ClinVar | Variant identification and clinical classification |
+| PolyPhen-2 | Prediction of potential effects of amino acid substitutions |
+| SIFT | Prediction of the functional impact of amino acid substitutions |
+| gnomAD | Population allele frequency information |
+| UniProt | CFTR protein information and functional annotation |
 
 ## Methodology
 
-1. Selected five CFTR missense variants classified as VUS in ClinVar.
-2. Collected variant identifiers, nucleotide changes, protein changes, and clinical significance annotations.
-3. Evaluated predicted protein effects using PolyPhen-2.
-4. Investigated functional impact predictions using SIFT.
-5. Examined population frequency information using gnomAD.
-6. Reviewed CFTR protein features and functional annotations using UniProt.
-7. Compared and integrated the available computational evidence for each variant.
+The project followed a comparative computational workflow:
 
-## Key Findings
+1. **Variant Identification:** Selected five CFTR missense variants from ClinVar.
+2. **Functional Prediction:** Evaluated the potential impact of amino acid substitutions using PolyPhen-2.
+3. **Conservation-Based Prediction:** Investigated the potential effects of substitutions using SIFT.
+4. **Population Frequency Analysis:** Examined available allele frequency information using gnomAD.
+5. **Protein Annotation:** Explored CFTR protein domains and functional regions using UniProt.
+6. **Comparative Analysis:** Integrated the collected evidence to compare the selected variants.
 
-The analysis demonstrated variation in computational predictions among the five selected CFTR missense variants.
+## Results and Analysis
 
-D58V emerged as the strongest computational candidate for further investigation because PolyPhen-2 and SIFT both indicated a potentially damaging effect.
+The selected variants were evaluated using multiple computational tools.
 
-Other variants showed differing levels of agreement between prediction tools, highlighting the importance of interpreting computational results together rather than relying on a single prediction.
+The analysis included:
 
-These findings do not establish clinical pathogenicity or confirm a causal relationship with cystic fibrosis.
+- ClinVar clinical significance and variant information.
+- PolyPhen-2 functional impact predictions.
+- SIFT functional impact predictions.
+- gnomAD population frequency data.
+- UniProt protein-level interpretation.
 
-## Repository Structure
+The combined results were used to identify differences in the computational evidence available for the five selected variants.
 
-```text
-CFTR-Missense-Variant-Analysis/
-│
-├── README.md
-│
-├── report/
-│   ├── README.md
-│   ├── CFTR_Missense_Variants_In_Silico_Analysis_Final.pdf
-│   └── CFTR_Missense_Variants_In_Silico_Analysis_Final.docx
-│
-└── data/
-    ├── README.md
-    └── CFTR_Variant_Analysis.xlsx
-```
-
-## Project Files
-
-- [Final Research Report (PDF)](report/CFTR_Missense_Variants_In_Silico_Analysis.pdf)
-- [Editable Research Report (DOCX)](report/CFTR_Missense_Variants_In_Silico_Analysis.docx)
-- [CFTR Variant Analysis Dataset (Excel)](data/CFTR_Variant_Analysis.xlsx)
+Detailed findings and comparison tables are provided in the research report and Excel dataset.
 
 ## Limitations
 
-- The analysis was restricted to five selected CFTR missense variants.
-- Computational prediction tools provide estimates and may produce conflicting results.
-- Prediction scores should not be interpreted as definitive evidence of pathogenicity.
-- Population frequency data may be unavailable for individual variants.
-- Computational findings require further evaluation using experimental and clinical evidence.
-- This project is intended for educational and portfolio purposes and does not constitute clinical interpretation, diagnosis, or clinical variant reclassification.
+- The study is based on a small selection of five CFTR missense variants.
+- Computational predictions do not establish pathogenicity.
+- Prediction tools may produce different results for the same variant.
+- Population frequency data may be limited or unavailable for certain variants.
+- VUS classifications require additional evidence before clinical reclassification.
+- Experimental validation and clinical interpretation are beyond the scope of this project.
 
-## Learning Outcomes
+## Project Files
 
-This project provided practical experience in:
+- [Final Research Report (PDF)](report/CFTR_Missense_Variants_In_Silico_Analysis_Final.pdf) – Complete research report presenting the background, methodology, results, discussion, and conclusions.
 
-- Exploring public genetic and protein databases.
-- Identifying and annotating genetic variants.
-- Interpreting missense variant predictions.
-- Investigating population allele frequency data.
-- Examining protein-level functional annotations.
-- Integrating evidence from multiple bioinformatics resources.
-- Presenting computational findings in a structured research report.
+- [Editable Research Report (DOCX)](report/CFTR_Missense_Variants_In_Silico_Analysis_Final.docx) – Editable version of the final research report.
+
+- [CFTR Variant Analysis Dataset (XLSX)](data/CFTR_Variant_Analysis.xlsx) – Spreadsheet containing the five selected variants and their computational analysis data.
 
 ## References and Resources
 
-- [ClinVar – NCBI](https://www.ncbi.nlm.nih.gov/clinvar/)
-- [PolyPhen-2](http://genetics.bwh.harvard.edu/pph2/)
-- [SIFT](https://sift.bii.a-star.edu.sg/)
-- [gnomAD](https://gnomad.broadinstitute.org/)
-- [UniProt](https://www.uniprot.org/)
+- ClinVar: https://www.ncbi.nlm.nih.gov/clinvar/
+- PolyPhen-2: http://genetics.bwh.harvard.edu/pph2/
+- SIFT: https://sift.bii.a-star.edu.sg/
+- gnomAD: https://gnomad.broadinstitute.org/
+- UniProt: https://www.uniprot.org/
 
----
+Additional scientific references are provided in [References.md](References.md).
 
-**Project Type:** Independent Bioinformatics Side Project  
-**Research Area:** Computational Genetics and Variant Analysis  
-**Gene:** CFTR  
-**Disease Context:** Cystic Fibrosis
+## Project Type
+
+Independent Bioinformatics Side Project
+
+## Author
+
+Janvi Tawde
+
+**Focus Areas:** Bioinformatics | Computational Biology | Genetic Variant Analysis | In Silico Analysis
