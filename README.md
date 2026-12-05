@@ -2,55 +2,61 @@
 
 ## Project Overview
 
-This project presents an educational bioinformatics analysis of five selected missense variants of the **CFTR (Cystic Fibrosis Transmembrane Conductance Regulator)** gene associated with cystic fibrosis.
+This independent bioinformatics project investigates five selected missense variants of the **CFTR (Cystic Fibrosis Transmembrane Conductance Regulator)** gene in the context of cystic fibrosis.
 
-The study integrates publicly available genetic and protein databases with computational prediction tools to explore the potential functional impact of selected variants classified as Variants of Uncertain Significance (VUS).
+The study integrates publicly available genetic and protein databases with computational prediction tools to explore the potential functional effects of selected CFTR variants classified as Variants of Uncertain Significance (VUS) in ClinVar.
+
+The analysis combines variant annotation, protein function prediction, population frequency investigation, and protein-level interpretation to compare the available computational evidence.
 
 ## Objectives
 
-- Identify selected CFTR missense variants using ClinVar.
-- Investigate predicted protein-level effects using PolyPhen-2 and SIFT.
-- Explore population allele frequency information using gnomAD.
-- Examine protein features and functional context using UniProt.
-- Compare computational evidence across the selected variants.
+- Identify five selected CFTR missense variants using ClinVar.
+- Investigate predicted protein effects using PolyPhen-2 and SIFT.
+- Examine population allele frequency information using gnomAD.
+- Explore protein features and functional annotations using UniProt.
+- Integrate and compare computational evidence across the selected variants.
 
 ## Variants Analysed
 
-Five selected CFTR missense variants were investigated:
+Five selected CFTR missense variants were included in this study.
 
-- S4L
-- S10T
-- R31L
-- Q39H
-- D58V
+| Variant | Coding DNA change | Protein change |
+|---|---|---|
+| S4L | c.11C>T | p.Ser4Leu |
+| S10T | c.29G>C | p.Ser10Thr |
+| R31L | c.92G>T | p.Arg31Leu |
+| Q39H | c.117A>C | p.Gln39His |
+| D58V | c.173A>T | p.Asp58Val |
 
 ## Tools and Databases
 
-| Tool / Database | Purpose |
+| Tool / Database | Application |
 |---|---|
-| ClinVar | Variant identification and clinical significance |
-| PolyPhen-2 | Prediction of potential protein damage |
-| SIFT | Prediction of functional effects of amino acid substitutions |
-| gnomAD | Population allele frequency information |
-| UniProt | Protein sequence and functional annotation |
+| ClinVar | Variant identification and clinical significance annotation |
+| PolyPhen-2 | Prediction of potential effects of amino acid substitutions on protein function |
+| SIFT | Prediction of whether amino acid substitutions may affect protein function |
+| gnomAD | Investigation of population allele frequency information |
+| UniProt | Protein sequence, functional features, and annotation |
 
 ## Methodology
 
-1. Selected five CFTR missense variants from ClinVar.
-2. Collected variant information and clinical significance annotations.
-3. Evaluated predicted effects using PolyPhen-2.
-4. Examined functional impact predictions using SIFT.
-5. Investigated population frequency data using gnomAD.
-6. Reviewed protein features and functional regions using UniProt.
-7. Integrated the findings for comparative interpretation.
+1. Selected five CFTR missense variants classified as VUS in ClinVar.
+2. Collected variant identifiers, nucleotide changes, protein changes, and clinical significance annotations.
+3. Evaluated predicted protein effects using PolyPhen-2.
+4. Investigated functional impact predictions using SIFT.
+5. Examined population frequency information using gnomAD.
+6. Reviewed CFTR protein features and functional annotations using UniProt.
+7. Compared and integrated the available computational evidence for each variant.
 
 ## Key Findings
 
-The computational analysis identified differences in predicted effects among the five selected variants.
+The analysis demonstrated variation in computational predictions among the five selected CFTR missense variants.
 
-D58V emerged as the strongest computational candidate for further investigation based on the combined prediction results obtained in this study.
+D58V emerged as the strongest computational candidate for further investigation because PolyPhen-2 and SIFT both indicated a potentially damaging effect.
 
-These findings represent computational predictions and do not establish clinical pathogenicity.
+Other variants showed differing levels of agreement between prediction tools, highlighting the importance of interpreting computational results together rather than relying on a single prediction.
+
+These findings do not establish clinical pathogenicity or confirm a causal relationship with cystic fibrosis.
 
 ## Repository Structure
 
@@ -73,29 +79,32 @@ CFTR-Missense-Variant-Analysis/
 
 - [Final Research Report (PDF)](report/CFTR_Missense_Variants_In_Silico_Analysis_Final.pdf)
 - [Editable Research Report (DOCX)](report/CFTR_Missense_Variants_In_Silico_Analysis_Final.docx)
-- [Variant Analysis Dataset (Excel)](data/CFTR_Variant_Analysis.xlsx)
+- [CFTR Variant Analysis Dataset (Excel)](data/CFTR_Variant_Analysis.xlsx)
 
 ## Limitations
 
-- Only five selected CFTR missense variants were analysed.
-- Computational prediction tools have inherent limitations.
-- Predictions do not independently establish pathogenicity.
-- Experimental validation and clinical evidence are required for definitive interpretation.
-- This project is intended for educational and portfolio purposes, not clinical diagnosis or variant reclassification.
+- The analysis was restricted to five selected CFTR missense variants.
+- Computational prediction tools provide estimates and may produce conflicting results.
+- Prediction scores should not be interpreted as definitive evidence of pathogenicity.
+- Population frequency data may be unavailable for individual variants.
+- Computational findings require further evaluation using experimental and clinical evidence.
+- This project is intended for educational and portfolio purposes and does not constitute clinical interpretation, diagnosis, or clinical variant reclassification.
 
 ## Learning Outcomes
 
 This project provided practical experience in:
 
-- Public genetic database exploration.
-- Variant annotation and interpretation.
-- Protein-level functional analysis.
-- Comparative computational analysis.
+- Exploring public genetic and protein databases.
+- Identifying and annotating genetic variants.
+- Interpreting missense variant predictions.
+- Investigating population allele frequency data.
+- Examining protein-level functional annotations.
 - Integrating evidence from multiple bioinformatics resources.
+- Presenting computational findings in a structured research report.
 
 ## References and Resources
 
-- [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/)
+- [ClinVar – NCBI](https://www.ncbi.nlm.nih.gov/clinvar/)
 - [PolyPhen-2](http://genetics.bwh.harvard.edu/pph2/)
 - [SIFT](https://sift.bii.a-star.edu.sg/)
 - [gnomAD](https://gnomad.broadinstitute.org/)
